@@ -18,6 +18,7 @@ pip install python-openstackclient
 ```
 Create your user credentials: 
 - log into [chameleon.org](https://chameleoncloud.org/)
+- Select one cluster (for example, CHI@TACC)
 - go to `Identity` -> `Application Credentials`
 - Create application credential and download the `openrc` file 
 - run the `openrc` file with: 
